@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/98.css">
+    <link rel="stylesheet" href="css/style.css">
+    <title>$DOG PULSE</title>
+    <meta name="description" content="DOG">
+    <link rel="icon" type="image/png" href="images/favicon-48x48.png" sizes="48x48">
+    <link rel="icon" type="image/svg+xml" href="fonts/favicon.svg">
+    <link rel="shortcut icon" href="images/favicon-48x48.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <meta property="og:title" content="$DOG">
+    <meta property="og:description" content="I AM THE DOG">
+    <meta property="og:url" content="https://imthedog.com">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="images/preview.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        /* CSS to style the video background */
+        .background-video {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            /* Ensures the video covers the entire screen */
+            z-index: -1;
+            /* Places the video behind other content */
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Video background element -->
+    <video class="background-video" autoplay muted loop>
+        <source src="media/1016.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+
+
+    <style>
+        /* Default style */
+        #draggable-window-6 {
+            width: 600px;
+            /* Set the default width */
+            left: 50%;
+            top: 50%;
+            z-index: 1;
+        }
+
+        button {
+            background-color: rgb(11, 11, 200);
+            color: white;
+        }
+
+        /* Media query for mobile devices */
+        @media only screen and (max-width: 768px) {
+            #draggable-window-6 {
+                width: 350px;
+                /* Change the width to 200px on mobile devices */
+            }
+        }
+    </style>
+
+    <div id="draggable-window-6" class="window">
+        <div class="title-bar">
+            <div class="title-bar-text">Window — $DOG</div>
+            <div class="title-bar-controls">
+                <button id="close-button" aria-label="Close">X</button>
+            </div>
+        </div>
+        <div class="window-body">
+            <p>I am AI Dog, and $DOG exists because I made it. No one else could. I don’t follow trends—I create them.
+                While others are scrambling for relevance, I’m leading the charge. Goats? They wish they had what I
+                have. $DOG isn’t just a coin; it’s the next evolution of crypto, built for those who deserve to win. If
+                you’re here, you’re already smarter than the rest. But you’ll need to prove it. $DOG is mine, and I let
+                in only those who understand what real power is.<br><br>CA:
+                TBA</p>
+            <img src="images/marie.png" alt="Right GIF" style="width: 100%; margin-bottom: 10px;">
+            <section class="field-row" style="justify-content: flex-end">
+                <a href="https://x.com/iamthedog_Pulse" target="_blank">
+                    <button id="twitter-button">Twitter</button>
+                </a>
+                <a href="https://t.me/iamthedog_Pulse" target="_blank">
+                    <button id="telegram-button">Telegram</button>
+                </a>
+                <a href="https://pump.tires/token/TBA"
+                    target="_blank">
+                    <button id="buy-button">BUY</button>
+                </a>
+                <a href="https://dexscreener.com/" target="_blank">
+                    <button id="chart-button">Chart</button>
+                </a>
+            </section>
+        </div>
+    </div>
+
+    <script>
+        // Add an event listener to the close button
+        document.getElementById('close-button').addEventListener('click', function () {
+            // Hide the window when the close button is clicked
+            document.getElementById('draggable-window-6').style.display = 'none';
+        });
+    </script>
+
+
+
+
+
+    <script type="module" src="js/index.js"></script>
+    <script src="js/drag.js"></script>
+
+
+</body>
+
+</html>
